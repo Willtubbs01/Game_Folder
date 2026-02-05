@@ -1,0 +1,49 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: black;
+  font-family: system-ui, sans-serif;
+}
+
+/* Container that the canvases live in */
+.main-game-holder {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Both canvases must be stacked on top of each other */
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+}
+
+/* Game canvas: scaled to fill screen */
+#game {
+  width: 100vw;
+  height: 100vh;
+  background-color: bisque;     /* you can remove this later */
+  image-rendering: pixelated;
+}
+
+/* UI canvas: same size, drawn in screen pixels via JS */
+#ui {
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}
+
+/* If you still want a DOM overlay for debugging */
+#overlay {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: aliceblue;
+  user-select: none;
+  z-index: 10;
+}
